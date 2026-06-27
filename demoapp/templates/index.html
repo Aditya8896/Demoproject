@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <script src="{% static 'js/index.js' %}"></script>
+</head>
+<body>
+    <h1>Django Application</h1>
+    <p id="para">I love you babes, I want to marry you</p>
+<button onclick="changecolor('blue')">Blue</button>
+<button onclick="changecolor('green')">Green</button> <br><br>
+<img src="{% static 'image/nature1.jpg' %}">
+<img src="{% static 'image/nature2.webp' %}">
+<img src="{% static 'image/nature3.jpg' %}">
+</body>
+</html>
